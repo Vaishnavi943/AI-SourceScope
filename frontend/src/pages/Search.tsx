@@ -86,7 +86,7 @@ export default function Search() {
         {data && !error && (
           <>
             <p className="text-xs text-muted-foreground">
-              {data.results.length} results · {data.retrieval}{data.rerank ? " + rerank" : ""} · top score {data.top_score?.toFixed(2)} · {Math.round(data.timings.total_ms ?? data.timings.embed_ms + data.timings.search_ms)} ms total
+              {data.results.length} results · {data.retrieval}{data.rerank ? " + rerank" : ""} · top score {data.top_score?.toFixed(2)} · {Math.round(data.timings.embed_ms + data.timings.search_ms)} ms total
               {isFetching && " · updating..."}
             </p>
             {data.results.map((r) => <SourceCard key={r.chunk_id} result={r} />)}
