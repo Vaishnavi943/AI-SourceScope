@@ -1,0 +1,59 @@
+{
+  "doc_id": "security-first",
+  "title": "Security - First Steps",
+  "url": "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+  "n_chars": 10083,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Security - First Steps",
+      "id": "security-first-steps"
+    },
+    {
+      "level": 2,
+      "text": "How it looks",
+      "id": "how-it-looks"
+    },
+    {
+      "level": 2,
+      "text": "Create main.py",
+      "id": "create-main-py"
+    },
+    {
+      "level": 2,
+      "text": "Run it",
+      "id": "run-it"
+    },
+    {
+      "level": 2,
+      "text": "Check it",
+      "id": "check-it"
+    },
+    {
+      "level": 2,
+      "text": "The password flow",
+      "id": "the-password-flow"
+    },
+    {
+      "level": 2,
+      "text": "FastAPI 's OAuth2PasswordBearer",
+      "id": "fastapis-oauth2passwordbearer"
+    },
+    {
+      "level": 3,
+      "text": "Use it",
+      "id": "use-it"
+    },
+    {
+      "level": 2,
+      "text": "What it does",
+      "id": "what-it-does"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

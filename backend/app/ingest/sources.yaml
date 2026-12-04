@@ -1,0 +1,22 @@
+# 20 FastAPI documentation pages. Topic: FastAPI. Edit to change topic.
+sources:
+  - {doc_id: first-steps,      title: "First Steps",                      url: "https://fastapi.tiangolo.com/tutorial/first-steps/"}
+  - {doc_id: path-params,      title: "Path Parameters",                  url: "https://fastapi.tiangolo.com/tutorial/path-params/"}
+  - {doc_id: query-params,     title: "Query Parameters",                 url: "https://fastapi.tiangolo.com/tutorial/query-params/"}
+  - {doc_id: request-body,     title: "Request Body",                     url: "https://fastapi.tiangolo.com/tutorial/body/"}
+  - {doc_id: query-validation, title: "Query Params and String Validations", url: "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/"}
+  - {doc_id: response-model,   title: "Response Model",                   url: "https://fastapi.tiangolo.com/tutorial/response-model/"}
+  - {doc_id: handling-errors,  title: "Handling Errors",                  url: "https://fastapi.tiangolo.com/tutorial/handling-errors/"}
+  - {doc_id: dependencies,     title: "Dependencies",                     url: "https://fastapi.tiangolo.com/tutorial/dependencies/"}
+  - {doc_id: security-first,   title: "Security - First Steps",           url: "https://fastapi.tiangolo.com/tutorial/security/first-steps/"}
+  - {doc_id: oauth2-jwt,       title: "OAuth2 with Password and JWT",     url: "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"}
+  - {doc_id: cors,             title: "CORS",                             url: "https://fastapi.tiangolo.com/tutorial/cors/"}
+  - {doc_id: middleware,       title: "Middleware",                       url: "https://fastapi.tiangolo.com/tutorial/middleware/"}
+  - {doc_id: background-tasks, title: "Background Tasks",                 url: "https://fastapi.tiangolo.com/tutorial/background-tasks/"}
+  - {doc_id: bigger-apps,      title: "Bigger Applications",              url: "https://fastapi.tiangolo.com/tutorial/bigger-applications/"}
+  - {doc_id: sql-databases,    title: "SQL Databases",                    url: "https://fastapi.tiangolo.com/tutorial/sql-databases/"}
+  - {doc_id: testing,          title: "Testing",                          url: "https://fastapi.tiangolo.com/tutorial/testing/"}
+  - {doc_id: request-files,    title: "Request Files",                    url: "https://fastapi.tiangolo.com/tutorial/request-files/"}
+  - {doc_id: websockets,       title: "WebSockets",                       url: "https://fastapi.tiangolo.com/advanced/websockets/"}
+  - {doc_id: async,            title: "Concurrency and async / await",    url: "https://fastapi.tiangolo.com/async/"}
+  - {doc_id: docker,           title: "FastAPI in Containers - Docker",   url: "https://fastapi.tiangolo.com/deployment/docker/"}

@@ -1,0 +1,101 @@
+{
+  "topic": "FastAPI documentation",
+  "version": 1,
+  "note": "Small separate set (not part of the frozen 30). Follow-ups carry a canned `history`; the simple pipelines do not use history.",
+  "items": [
+    {
+      "id": "c01",
+      "type": "multi_part",
+      "question": "How do I allow cross-origin requests and add a custom middleware to my app?",
+      "answerable": true,
+      "gold_doc_id": [
+        "cors",
+        "middleware"
+      ],
+      "gold_section": [
+        "Use CORSMiddleware",
+        "Create a middleware"
+      ],
+      "reference_answer": "Add CORSMiddleware with allow_origins via app.add_middleware for CORS, and create a custom middleware with the @app.middleware(\"http\") decorator on an async function taking (request, call_next)."
+    },
+    {
+      "id": "c02",
+      "type": "multi_part",
+      "question": "How do I make a query parameter optional and also limit it to at most 50 characters?",
+      "answerable": true,
+      "gold_doc_id": [
+        "query-params",
+        "query-validation"
+      ],
+      "gold_section": [
+        "Optional parameters",
+        "Additional validation"
+      ],
+      "reference_answer": "Give the parameter a default of None to make it optional, and add validation with Query(max_length=50), e.g. Annotated[str | None, Query(max_length=50)]."
+    },
+    {
+      "id": "c03",
+      "type": "follow_up",
+      "answerable": true,
+      "history": [
+        {
+          "role": "user",
+          "content": "How do I upload a file in FastAPI?"
+        },
+        {
+          "role": "assistant",
+          "content": "Declare a parameter of type UploadFile (or bytes with File()) in your path operation function; import File and UploadFile from fastapi."
+        }
+      ],
+      "question": "What's the difference between that and using bytes?",
+      "gold_doc_id": "request-files",
+      "gold_section": [
+        "File Parameters with UploadFile",
+        "Define File Parameters"
+      ],
+      "reference_answer": "UploadFile uses a spooled file that stays in memory up to a size limit and then goes to disk, so it suits large files, and it exposes metadata and an async file-like interface. A bytes parameter reads the whole file into memory."
+    },
+    {
+      "id": "c04",
+      "type": "follow_up",
+      "answerable": true,
+      "history": [
+        {
+          "role": "user",
+          "content": "How do I run a background task after returning a response?"
+        },
+        {
+          "role": "assistant",
+          "content": "Declare a BackgroundTasks parameter in the path operation function and call background_tasks.add_task(func, *args)."
+        }
+      ],
+      "question": "Can I use that inside a dependency too?",
+      "gold_doc_id": "background-tasks",
+      "gold_section": [
+        "Dependency Injection"
+      ],
+      "reference_answer": "Yes. You can declare a BackgroundTasks parameter at several levels, including in dependencies and sub-dependencies; FastAPI merges them so all the tasks run after the response is sent."
+    },
+    {
+      "id": "c05",
+      "type": "follow_up",
+      "answerable": true,
+      "history": [
+        {
+          "role": "user",
+          "content": "What is a dependency in FastAPI?"
+        },
+        {
+          "role": "assistant",
+          "content": "A dependency is a function (or callable) that a path operation declares with Depends(); FastAPI calls it and passes its result in."
+        }
+      ],
+      "question": "How would I use it to share the same query parameters across several endpoints?",
+      "gold_doc_id": "dependencies",
+      "gold_section": [
+        "Create a dependency, or \"dependable\""
+      ],
+      "reference_answer": "Write a dependency function that takes the common query parameters, declare it in each path operation with Depends(), and use its return value."
+    }
+  ]
+}

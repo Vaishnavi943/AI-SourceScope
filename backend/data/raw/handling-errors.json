@@ -1,0 +1,74 @@
+{
+  "doc_id": "handling-errors",
+  "title": "Handling Errors",
+  "url": "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+  "n_chars": 13295,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Handling Errors",
+      "id": "handling-errors"
+    },
+    {
+      "level": 2,
+      "text": "Use HTTPException",
+      "id": "use-httpexception"
+    },
+    {
+      "level": 3,
+      "text": "Import HTTPException",
+      "id": "import-httpexception"
+    },
+    {
+      "level": 3,
+      "text": "Raise an HTTPException in your code",
+      "id": "raise-an-httpexception-in-your-code"
+    },
+    {
+      "level": 3,
+      "text": "The resulting response",
+      "id": "the-resulting-response"
+    },
+    {
+      "level": 2,
+      "text": "Add custom headers",
+      "id": "add-custom-headers"
+    },
+    {
+      "level": 2,
+      "text": "Install custom exception handlers",
+      "id": "install-custom-exception-handlers"
+    },
+    {
+      "level": 2,
+      "text": "Override the default exception handlers",
+      "id": "override-the-default-exception-handlers"
+    },
+    {
+      "level": 3,
+      "text": "Override request validation exceptions",
+      "id": "override-request-validation-exceptions"
+    },
+    {
+      "level": 3,
+      "text": "Override the HTTPException error handler",
+      "id": "override-the-httpexception-error-handler"
+    },
+    {
+      "level": 3,
+      "text": "Use the RequestValidationError body",
+      "id": "use-the-requestvalidationerror-body"
+    },
+    {
+      "level": 4,
+      "text": "FastAPI's HTTPException vs Starlette's HTTPException",
+      "id": "fastapis-httpexception-vs-starlettes-httpexception"
+    },
+    {
+      "level": 3,
+      "text": "Reuse FastAPI 's exception handlers",
+      "id": "reuse-fastapis-exception-handlers"
+    }
+  ],
+  "status": "fetched"
+}

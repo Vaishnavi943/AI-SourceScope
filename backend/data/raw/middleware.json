@@ -1,0 +1,34 @@
+{
+  "doc_id": "middleware",
+  "title": "Middleware",
+  "url": "https://fastapi.tiangolo.com/tutorial/middleware/",
+  "n_chars": 4494,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Middleware",
+      "id": "middleware"
+    },
+    {
+      "level": 2,
+      "text": "Create a middleware",
+      "id": "create-a-middleware"
+    },
+    {
+      "level": 3,
+      "text": "Before and after the response",
+      "id": "before-and-after-the-response"
+    },
+    {
+      "level": 2,
+      "text": "Multiple middleware execution order",
+      "id": "multiple-middleware-execution-order"
+    },
+    {
+      "level": 2,
+      "text": "Other middlewares",
+      "id": "other-middlewares"
+    }
+  ],
+  "status": "fetched"
+}

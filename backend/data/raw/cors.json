@@ -1,0 +1,49 @@
+{
+  "doc_id": "cors",
+  "title": "CORS",
+  "url": "https://fastapi.tiangolo.com/tutorial/cors/",
+  "n_chars": 5727,
+  "headings": [
+    {
+      "level": 1,
+      "text": "CORS (Cross-Origin Resource Sharing)",
+      "id": "cors-cross-origin-resource-sharing"
+    },
+    {
+      "level": 2,
+      "text": "Origin",
+      "id": "origin"
+    },
+    {
+      "level": 2,
+      "text": "Steps",
+      "id": "steps"
+    },
+    {
+      "level": 2,
+      "text": "Wildcards",
+      "id": "wildcards"
+    },
+    {
+      "level": 2,
+      "text": "Use CORSMiddleware",
+      "id": "use-corsmiddleware"
+    },
+    {
+      "level": 3,
+      "text": "CORS preflight requests",
+      "id": "cors-preflight-requests"
+    },
+    {
+      "level": 3,
+      "text": "Simple requests",
+      "id": "simple-requests"
+    },
+    {
+      "level": 2,
+      "text": "More info",
+      "id": "more-info"
+    }
+  ],
+  "status": "fetched"
+}

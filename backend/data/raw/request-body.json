@@ -1,0 +1,64 @@
+{
+  "doc_id": "request-body",
+  "title": "Request Body",
+  "url": "https://fastapi.tiangolo.com/tutorial/body/",
+  "n_chars": 8129,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Request Body",
+      "id": "request-body"
+    },
+    {
+      "level": 2,
+      "text": "Import Pydantic's BaseModel",
+      "id": "import-pydantics-basemodel"
+    },
+    {
+      "level": 2,
+      "text": "Create your data model",
+      "id": "create-your-data-model"
+    },
+    {
+      "level": 2,
+      "text": "Declare it as a parameter",
+      "id": "declare-it-as-a-parameter"
+    },
+    {
+      "level": 2,
+      "text": "Results",
+      "id": "results"
+    },
+    {
+      "level": 2,
+      "text": "Automatic docs",
+      "id": "automatic-docs"
+    },
+    {
+      "level": 2,
+      "text": "Editor support",
+      "id": "editor-support"
+    },
+    {
+      "level": 2,
+      "text": "Use the model",
+      "id": "use-the-model"
+    },
+    {
+      "level": 2,
+      "text": "Request body + path parameters",
+      "id": "request-body-path-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Request body + path + query parameters",
+      "id": "request-body-path-query-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Without Pydantic",
+      "id": "without-pydantic"
+    }
+  ],
+  "status": "fetched"
+}

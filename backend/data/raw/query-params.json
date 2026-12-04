@@ -1,0 +1,39 @@
+{
+  "doc_id": "query-params",
+  "title": "Query Parameters",
+  "url": "https://fastapi.tiangolo.com/tutorial/query-params/",
+  "n_chars": 6206,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Query Parameters",
+      "id": "query-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Defaults",
+      "id": "defaults"
+    },
+    {
+      "level": 2,
+      "text": "Optional parameters",
+      "id": "optional-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Query parameter type conversion",
+      "id": "query-parameter-type-conversion"
+    },
+    {
+      "level": 2,
+      "text": "Multiple path and query parameters",
+      "id": "multiple-path-and-query-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Required query parameters",
+      "id": "required-query-parameters"
+    }
+  ],
+  "status": "fetched"
+}

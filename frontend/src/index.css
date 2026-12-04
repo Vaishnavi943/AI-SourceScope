@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens: neutral surfaces + ONE accent (indigo). Components use these names
+   (bg-card, text-muted-foreground, ...), so switching light/dark only swaps variables. */
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 224 20% 10%;
+    --card: 0 0% 100%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 38%;
+    --border: 220 13% 90%;
+    --primary: 239 84% 60%;
+    --primary-foreground: 0 0% 100%;
+    --ring: 239 84% 60%;
+  }
+  .dark {
+    --background: 224 20% 7%;
+    --foreground: 220 14% 96%;
+    --card: 224 18% 10%;
+    --muted: 224 14% 15%;
+    --muted-foreground: 220 9% 66%;
+    --border: 224 12% 20%;
+    --primary: 239 90% 72%;
+    --primary-foreground: 224 20% 7%;
+    --ring: 239 90% 72%;
+  }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground antialiased font-sans; }
+}
+
+@layer components {
+  .md-answer { @apply text-[15px] leading-relaxed; }
+  .md-answer > * + * { @apply mt-3; }
+  .md-answer ul { @apply list-disc pl-5; }
+  .md-answer ol { @apply list-decimal pl-5; }
+  .md-answer li + li { @apply mt-1; }
+  .md-answer pre { @apply overflow-x-auto rounded-lg bg-muted p-3 text-xs; }
+  .md-answer code { @apply rounded bg-muted px-1 py-0.5 font-mono text-[13px]; }
+  .md-answer pre code { @apply bg-transparent p-0; }
+}

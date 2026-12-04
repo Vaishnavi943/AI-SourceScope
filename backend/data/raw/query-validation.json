@@ -1,0 +1,134 @@
+{
+  "doc_id": "query-validation",
+  "title": "Query Params and String Validations",
+  "url": "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+  "n_chars": 29086,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Query Parameters and String Validations",
+      "id": "query-parameters-and-string-validations"
+    },
+    {
+      "level": 2,
+      "text": "Additional validation",
+      "id": "additional-validation"
+    },
+    {
+      "level": 3,
+      "text": "Import Query and Annotated",
+      "id": "import-query-and-annotated"
+    },
+    {
+      "level": 2,
+      "text": "Use Annotated in the type for the q parameter",
+      "id": "use-annotated-in-the-type-for-the-q-parameter"
+    },
+    {
+      "level": 2,
+      "text": "Add Query to Annotated in the q parameter",
+      "id": "add-query-to-annotated-in-the-q-parameter"
+    },
+    {
+      "level": 2,
+      "text": "Alternative (old): Query as the default value",
+      "id": "alternative-old-query-as-the-default-value"
+    },
+    {
+      "level": 3,
+      "text": "Query as the default value or in Annotated",
+      "id": "query-as-the-default-value-or-in-annotated"
+    },
+    {
+      "level": 3,
+      "text": "Advantages of Annotated",
+      "id": "advantages-of-annotated"
+    },
+    {
+      "level": 2,
+      "text": "Add more validations",
+      "id": "add-more-validations"
+    },
+    {
+      "level": 2,
+      "text": "Add regular expressions",
+      "id": "add-regular-expressions"
+    },
+    {
+      "level": 2,
+      "text": "Default values",
+      "id": "default-values"
+    },
+    {
+      "level": 2,
+      "text": "Required parameters",
+      "id": "required-parameters"
+    },
+    {
+      "level": 3,
+      "text": "Required parameters and None",
+      "id": "required-parameters-and-none"
+    },
+    {
+      "level": 2,
+      "text": "Query parameter list / multiple values",
+      "id": "query-parameter-list-multiple-values"
+    },
+    {
+      "level": 3,
+      "text": "Query parameter list / multiple values with defaults",
+      "id": "query-parameter-list-multiple-values-with-defaults"
+    },
+    {
+      "level": 4,
+      "text": "Using just list",
+      "id": "using-just-list"
+    },
+    {
+      "level": 2,
+      "text": "Declare more metadata",
+      "id": "declare-more-metadata"
+    },
+    {
+      "level": 2,
+      "text": "Alias parameters",
+      "id": "alias-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Deprecating parameters",
+      "id": "deprecating-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Exclude parameters from OpenAPI",
+      "id": "exclude-parameters-from-openapi"
+    },
+    {
+      "level": 2,
+      "text": "Custom Validation",
+      "id": "custom-validation"
+    },
+    {
+      "level": 3,
+      "text": "Understand that Code",
+      "id": "understand-that-code"
+    },
+    {
+      "level": 4,
+      "text": "String with value.startswith()",
+      "id": "string-with-value-startswith"
+    },
+    {
+      "level": 4,
+      "text": "A Random Item",
+      "id": "a-random-item"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

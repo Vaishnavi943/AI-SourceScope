@@ -1,0 +1,10 @@
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+# Single-page app: every path serves index.html so React Router routes survive a refresh or a shared link.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,114 @@
+{
+  "doc_id": "async",
+  "title": "Concurrency and async / await",
+  "url": "https://fastapi.tiangolo.com/async/",
+  "n_chars": 22510,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Concurrency and async / await",
+      "id": "concurrency-and-async-await"
+    },
+    {
+      "level": 2,
+      "text": "In a hurry?",
+      "id": "in-a-hurry"
+    },
+    {
+      "level": 2,
+      "text": "Technical Details",
+      "id": "technical-details"
+    },
+    {
+      "level": 2,
+      "text": "Asynchronous Code",
+      "id": "asynchronous-code"
+    },
+    {
+      "level": 3,
+      "text": "Concurrency and Burgers",
+      "id": "concurrency-and-burgers"
+    },
+    {
+      "level": 3,
+      "text": "Concurrent Burgers",
+      "id": "concurrent-burgers"
+    },
+    {
+      "level": 3,
+      "text": "Parallel Burgers",
+      "id": "parallel-burgers"
+    },
+    {
+      "level": 3,
+      "text": "Burger Conclusion",
+      "id": "burger-conclusion"
+    },
+    {
+      "level": 3,
+      "text": "Is concurrency better than parallelism?",
+      "id": "is-concurrency-better-than-parallelism"
+    },
+    {
+      "level": 3,
+      "text": "Concurrency + Parallelism: Web + Machine Learning",
+      "id": "concurrency-parallelism-web-machine-learning"
+    },
+    {
+      "level": 2,
+      "text": "async and await",
+      "id": "async-and-await"
+    },
+    {
+      "level": 3,
+      "text": "More technical details",
+      "id": "more-technical-details"
+    },
+    {
+      "level": 3,
+      "text": "Write your own async code",
+      "id": "write-your-own-async-code"
+    },
+    {
+      "level": 3,
+      "text": "Other forms of asynchronous code",
+      "id": "other-forms-of-asynchronous-code"
+    },
+    {
+      "level": 2,
+      "text": "Coroutines",
+      "id": "coroutines"
+    },
+    {
+      "level": 2,
+      "text": "Conclusion",
+      "id": "conclusion"
+    },
+    {
+      "level": 2,
+      "text": "Very Technical Details",
+      "id": "very-technical-details"
+    },
+    {
+      "level": 3,
+      "text": "Path operation functions",
+      "id": "path-operation-functions"
+    },
+    {
+      "level": 3,
+      "text": "Dependencies",
+      "id": "dependencies"
+    },
+    {
+      "level": 3,
+      "text": "Sub-dependencies",
+      "id": "sub-dependencies"
+    },
+    {
+      "level": 3,
+      "text": "Other utility functions",
+      "id": "other-utility-functions"
+    }
+  ],
+  "status": "fetched"
+}

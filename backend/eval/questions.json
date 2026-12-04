@@ -1,0 +1,335 @@
+{
+  "topic": "FastAPI documentation",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q01",
+      "type": "factual",
+      "question": "At what default URL are the interactive API docs served, and which tool powers them?",
+      "answerable": true,
+      "gold_doc_id": "first-steps",
+      "gold_section": [
+        "Interactive API docs"
+      ],
+      "reference_answer": "At /docs (e.g. http://127.0.0.1:8000/docs), powered by Swagger UI."
+    },
+    {
+      "id": "q02",
+      "type": "howto",
+      "question": "How do I restrict a path parameter to a fixed set of allowed values?",
+      "answerable": true,
+      "gold_doc_id": "path-params",
+      "gold_section": [
+        "Predefined values"
+      ],
+      "reference_answer": "Create a class that inherits from str and Enum with the allowed values and use it as the type of the path parameter."
+    },
+    {
+      "id": "q03",
+      "type": "howto",
+      "question": "When should I use a plain def instead of async def for a path operation function?",
+      "answerable": true,
+      "gold_doc_id": "async",
+      "gold_section": [
+        "In a hurry?",
+        "Path operation functions"
+      ],
+      "reference_answer": "Use def when calling a library that does not support await (e.g. most database libraries) or when unsure; FastAPI runs def functions in an external threadpool."
+    },
+    {
+      "id": "q04",
+      "type": "howto",
+      "question": "How do I make a query parameter optional?",
+      "answerable": true,
+      "gold_doc_id": "query-params",
+      "gold_section": [
+        "Optional parameters"
+      ],
+      "reference_answer": "Set its default value to None (e.g. q: str | None = None)."
+    },
+    {
+      "id": "q05",
+      "type": "howto",
+      "question": "How do I define the structure of a JSON request body?",
+      "answerable": true,
+      "gold_doc_id": "request-body",
+      "gold_section": [
+        "Create your data model"
+      ],
+      "reference_answer": "Declare a class inheriting from Pydantic BaseModel with typed attributes and use it as a parameter type in the path operation function."
+    },
+    {
+      "id": "q06",
+      "type": "config",
+      "question": "How do I limit a query parameter to at most 50 characters?",
+      "answerable": true,
+      "gold_doc_id": "query-validation",
+      "gold_section": [
+        "Additional validation",
+        "Add more validations"
+      ],
+      "reference_answer": "Use Query with max_length=50, e.g. Annotated[str | None, Query(max_length=50)]."
+    },
+    {
+      "id": "q07",
+      "type": "howto",
+      "question": "How can I make sure a user's password is not included in the API response?",
+      "answerable": true,
+      "gold_doc_id": "response-model",
+      "gold_section": [
+        "Add an output model",
+        "Return Type and Data Filtering"
+      ],
+      "reference_answer": "Use a separate output model without the password field as the return type / response_model so FastAPI filters the data."
+    },
+    {
+      "id": "q08",
+      "type": "howto",
+      "question": "How do I return an HTTP 404 error to the client?",
+      "answerable": true,
+      "gold_doc_id": "handling-errors",
+      "gold_section": [
+        "Use HTTPException"
+      ],
+      "reference_answer": "Raise HTTPException(status_code=404, detail=...) inside the path operation function."
+    },
+    {
+      "id": "q09",
+      "type": "howto",
+      "question": "How do I reuse the same common query parameters in several path operations?",
+      "answerable": true,
+      "gold_doc_id": "dependencies",
+      "gold_section": [
+        "Create a dependency, or \"dependable\""
+      ],
+      "reference_answer": "Write a dependency function that takes those parameters and declare it in each path operation with Depends()."
+    },
+    {
+      "id": "q10",
+      "type": "comparison",
+      "question": "How does declaring a query parameter differ from declaring a path parameter?",
+      "answerable": true,
+      "gold_doc_id": [
+        "path-params",
+        "query-params"
+      ],
+      "gold_section": [
+        "Path Parameters",
+        "Query Parameters"
+      ],
+      "reference_answer": "Path parameters appear in the path string in curly braces and as function arguments with the same name; query parameters are function arguments not in the path and are read from the ?key=value part of the URL."
+    },
+    {
+      "id": "q11",
+      "type": "factual",
+      "question": "What does the 'sub' key in a JWT represent?",
+      "answerable": true,
+      "gold_doc_id": "oauth2-jwt",
+      "gold_section": [
+        "About JWT",
+        "JWT specification"
+      ],
+      "reference_answer": "The subject of the token: it identifies the user (e.g. the username)."
+    },
+    {
+      "id": "q12",
+      "type": "config",
+      "question": "What value do I pass to allow_origins to allow requests from any origin?",
+      "answerable": true,
+      "gold_doc_id": "cors",
+      "gold_section": [
+        "Use CORSMiddleware"
+      ],
+      "reference_answer": "A list containing \"*\" (a wildcard), i.e. allow_origins=[\"*\"]; credentials are not allowed with the wildcard."
+    },
+    {
+      "id": "q13",
+      "type": "howto",
+      "question": "How do I add a custom middleware that runs for every request?",
+      "answerable": true,
+      "gold_doc_id": "middleware",
+      "gold_section": [
+        "Create a middleware"
+      ],
+      "reference_answer": "Use the @app.middleware(\"http\") decorator on an async function that takes (request, call_next)."
+    },
+    {
+      "id": "q14",
+      "type": "howto",
+      "question": "How do I run a function after the response has been sent?",
+      "answerable": true,
+      "gold_doc_id": "background-tasks",
+      "gold_section": [
+        "Using BackgroundTasks"
+      ],
+      "reference_answer": "Declare a BackgroundTasks parameter and call background_tasks.add_task(func, args)."
+    },
+    {
+      "id": "q15",
+      "type": "howto",
+      "question": "How do I split my path operations across several files?",
+      "answerable": true,
+      "gold_doc_id": "bigger-apps",
+      "gold_section": [
+        "APIRouter"
+      ],
+      "reference_answer": "Create APIRouter instances in separate modules and attach them to the app with app.include_router()."
+    },
+    {
+      "id": "q16",
+      "type": "factual",
+      "question": "Which library does the SQL databases tutorial use to talk to the database?",
+      "answerable": true,
+      "gold_doc_id": "sql-databases",
+      "gold_section": [
+        "Install SQLModel",
+        "SQL (Relational) Databases"
+      ],
+      "reference_answer": "SQLModel."
+    },
+    {
+      "id": "q17",
+      "type": "factual",
+      "question": "Which class do I use to test a FastAPI app, and which package does it require?",
+      "answerable": true,
+      "gold_doc_id": "testing",
+      "gold_section": [
+        "Using TestClient"
+      ],
+      "reference_answer": "TestClient from fastapi.testclient; it requires httpx."
+    },
+    {
+      "id": "q18",
+      "type": "howto",
+      "question": "How do I declare a file upload parameter?",
+      "answerable": true,
+      "gold_doc_id": "request-files",
+      "gold_section": [
+        "Define File Parameters"
+      ],
+      "reference_answer": "Import File and UploadFile from fastapi and declare a parameter typed UploadFile (or bytes with File())."
+    },
+    {
+      "id": "q19",
+      "type": "howto",
+      "question": "How do I accept a WebSocket connection and send text back to the client?",
+      "answerable": true,
+      "gold_doc_id": "websockets",
+      "gold_section": [
+        "Create a websocket"
+      ],
+      "reference_answer": "Declare a websocket: WebSocket parameter, await websocket.accept(), then await websocket.receive_text() and await websocket.send_text()."
+    },
+    {
+      "id": "q20",
+      "type": "config",
+      "question": "Why should requirements.txt be copied into the image before the rest of the application code?",
+      "answerable": true,
+      "gold_doc_id": "docker",
+      "gold_section": [
+        "Docker Cache"
+      ],
+      "reference_answer": "So Docker can cache the dependency-installation layer and reuse it when only the app code changes."
+    },
+    {
+      "id": "q21",
+      "type": "unanswerable",
+      "question": "How do I deploy a FastAPI app to AWS Lambda?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "clearly outside the 20 pages"
+    },
+    {
+      "id": "q22",
+      "type": "unanswerable",
+      "question": "How do I limit each client to 100 requests per minute?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "no built-in rate limiting; near-miss with middleware"
+    },
+    {
+      "id": "q23",
+      "type": "unanswerable",
+      "question": "How do I send an email with an attachment over SMTP?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "near-miss: background-tasks email example only writes to a file"
+    },
+    {
+      "id": "q24",
+      "type": "unanswerable",
+      "question": "How do I accept Stripe payments in a FastAPI app?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "clearly outside"
+    },
+    {
+      "id": "q25",
+      "type": "unanswerable",
+      "question": "What is the maximum file size FastAPI accepts for uploads by default?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "near-miss with request-files; verify the page states no such limit"
+    },
+    {
+      "id": "q26",
+      "type": "unanswerable",
+      "question": "How do I cache API responses in Redis?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "clearly outside"
+    },
+    {
+      "id": "q27",
+      "type": "unanswerable",
+      "question": "How do I expose Prometheus metrics from FastAPI?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "clearly outside"
+    },
+    {
+      "id": "q28",
+      "type": "unanswerable",
+      "question": "How do I use Django ORM models inside a FastAPI path operation?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "near-miss with sql-databases"
+    },
+    {
+      "id": "q29",
+      "type": "unanswerable",
+      "question": "Does FastAPI natively support HTTP/3 (QUIC)?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "clearly outside"
+    },
+    {
+      "id": "q30",
+      "type": "unanswerable",
+      "question": "How do I implement GraphQL subscriptions with Strawberry?",
+      "answerable": false,
+      "gold_doc_id": null,
+      "gold_section": null,
+      "reference_answer": null,
+      "note": "outside the 20 pages"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# secrets and local state
+.env
+backend/.env
+backend/.venv/
+backend/data/chroma/
+backend/data/chunks/
+backend/data/*.db
+backend/data/*.sqlite*
+# NOT ignored on purpose: backend/data/raw (cached doc pages: reproducible builds) and backend/eval/results (published results)
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+frontend/dist/
+.DS_Store

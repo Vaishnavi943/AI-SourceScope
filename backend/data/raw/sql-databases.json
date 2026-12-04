@@ -1,0 +1,144 @@
+{
+  "doc_id": "sql-databases",
+  "title": "SQL Databases",
+  "url": "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+  "n_chars": 104105,
+  "headings": [
+    {
+      "level": 1,
+      "text": "SQL (Relational) Databases",
+      "id": "sql-relational-databases"
+    },
+    {
+      "level": 2,
+      "text": "Install SQLModel",
+      "id": "install-sqlmodel"
+    },
+    {
+      "level": 2,
+      "text": "Create the App with a Single Model",
+      "id": "create-the-app-with-a-single-model"
+    },
+    {
+      "level": 3,
+      "text": "Create Models",
+      "id": "create-models"
+    },
+    {
+      "level": 3,
+      "text": "Create an Engine",
+      "id": "create-an-engine"
+    },
+    {
+      "level": 3,
+      "text": "Create the Tables",
+      "id": "create-the-tables"
+    },
+    {
+      "level": 3,
+      "text": "Create a Session Dependency",
+      "id": "create-a-session-dependency"
+    },
+    {
+      "level": 3,
+      "text": "Create Database Tables on Startup",
+      "id": "create-database-tables-on-startup"
+    },
+    {
+      "level": 3,
+      "text": "Create a Hero",
+      "id": "create-a-hero"
+    },
+    {
+      "level": 3,
+      "text": "Read Heroes",
+      "id": "read-heroes"
+    },
+    {
+      "level": 3,
+      "text": "Read One Hero",
+      "id": "read-one-hero"
+    },
+    {
+      "level": 3,
+      "text": "Delete a Hero",
+      "id": "delete-a-hero"
+    },
+    {
+      "level": 3,
+      "text": "Run the App",
+      "id": "run-the-app"
+    },
+    {
+      "level": 2,
+      "text": "Update the App with Multiple Models",
+      "id": "update-the-app-with-multiple-models"
+    },
+    {
+      "level": 3,
+      "text": "Create Multiple Models",
+      "id": "create-multiple-models"
+    },
+    {
+      "level": 4,
+      "text": "HeroBase - the base class",
+      "id": "herobase-the-base-class"
+    },
+    {
+      "level": 4,
+      "text": "Hero - the table model",
+      "id": "hero-the-table-model"
+    },
+    {
+      "level": 4,
+      "text": "HeroPublic - the public data model",
+      "id": "heropublic-the-public-data-model"
+    },
+    {
+      "level": 4,
+      "text": "HeroCreate - the data model to create a hero",
+      "id": "herocreate-the-data-model-to-create-a-hero"
+    },
+    {
+      "level": 4,
+      "text": "HeroUpdate - the data model to update a hero",
+      "id": "heroupdate-the-data-model-to-update-a-hero"
+    },
+    {
+      "level": 3,
+      "text": "Create with HeroCreate and return a HeroPublic",
+      "id": "create-with-herocreate-and-return-a-heropublic"
+    },
+    {
+      "level": 3,
+      "text": "Read Heroes with HeroPublic",
+      "id": "read-heroes-with-heropublic"
+    },
+    {
+      "level": 3,
+      "text": "Read One Hero with HeroPublic",
+      "id": "read-one-hero-with-heropublic"
+    },
+    {
+      "level": 3,
+      "text": "Update a Hero with HeroUpdate",
+      "id": "update-a-hero-with-heroupdate"
+    },
+    {
+      "level": 3,
+      "text": "Delete a Hero Again",
+      "id": "delete-a-hero-again"
+    },
+    {
+      "level": 3,
+      "text": "Run the App Again",
+      "id": "run-the-app-again"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

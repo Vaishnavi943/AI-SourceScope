@@ -1,0 +1,49 @@
+{
+  "doc_id": "background-tasks",
+  "title": "Background Tasks",
+  "url": "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+  "n_chars": 7531,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Background Tasks",
+      "id": "background-tasks"
+    },
+    {
+      "level": 2,
+      "text": "Using BackgroundTasks",
+      "id": "using-backgroundtasks"
+    },
+    {
+      "level": 2,
+      "text": "Create a task function",
+      "id": "create-a-task-function"
+    },
+    {
+      "level": 2,
+      "text": "Add the background task",
+      "id": "add-the-background-task"
+    },
+    {
+      "level": 2,
+      "text": "Dependency Injection",
+      "id": "dependency-injection"
+    },
+    {
+      "level": 2,
+      "text": "Technical Details",
+      "id": "technical-details"
+    },
+    {
+      "level": 2,
+      "text": "Caveat",
+      "id": "caveat"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

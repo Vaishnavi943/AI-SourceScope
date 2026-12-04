@@ -1,0 +1,79 @@
+{
+  "doc_id": "oauth2-jwt",
+  "title": "OAuth2 with Password and JWT",
+  "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+  "n_chars": 44174,
+  "headings": [
+    {
+      "level": 1,
+      "text": "OAuth2 with Password (and hashing), Bearer with JWT tokens",
+      "id": "oauth2-with-password-and-hashing-bearer-with-jwt-tokens"
+    },
+    {
+      "level": 2,
+      "text": "About JWT",
+      "id": "about-jwt"
+    },
+    {
+      "level": 2,
+      "text": "Install PyJWT",
+      "id": "install-pyjwt"
+    },
+    {
+      "level": 2,
+      "text": "Password hashing",
+      "id": "password-hashing"
+    },
+    {
+      "level": 3,
+      "text": "Why use password hashing",
+      "id": "why-use-password-hashing"
+    },
+    {
+      "level": 2,
+      "text": "Install pwdlib",
+      "id": "install-pwdlib"
+    },
+    {
+      "level": 2,
+      "text": "Hash and verify the passwords",
+      "id": "hash-and-verify-the-passwords"
+    },
+    {
+      "level": 2,
+      "text": "Handle JWT tokens",
+      "id": "handle-jwt-tokens"
+    },
+    {
+      "level": 2,
+      "text": "Update the dependencies",
+      "id": "update-the-dependencies"
+    },
+    {
+      "level": 2,
+      "text": "Update the /token path operation",
+      "id": "update-the-token-path-operation"
+    },
+    {
+      "level": 3,
+      "text": "Technical details about the JWT \"subject\" sub",
+      "id": "technical-details-about-the-jwt-subject-sub"
+    },
+    {
+      "level": 2,
+      "text": "Check it",
+      "id": "check-it"
+    },
+    {
+      "level": 2,
+      "text": "Advanced usage with scopes",
+      "id": "advanced-usage-with-scopes"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

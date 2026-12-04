@@ -1,0 +1,144 @@
+{
+  "doc_id": "first-steps",
+  "title": "First Steps",
+  "url": "https://fastapi.tiangolo.com/tutorial/first-steps/",
+  "n_chars": 13660,
+  "headings": [
+    {
+      "level": 1,
+      "text": "First Steps",
+      "id": "first-steps"
+    },
+    {
+      "level": 3,
+      "text": "Check it",
+      "id": "check-it"
+    },
+    {
+      "level": 3,
+      "text": "Interactive API docs",
+      "id": "interactive-api-docs"
+    },
+    {
+      "level": 3,
+      "text": "Alternative API docs",
+      "id": "alternative-api-docs"
+    },
+    {
+      "level": 3,
+      "text": "OpenAPI",
+      "id": "openapi"
+    },
+    {
+      "level": 4,
+      "text": "\"Schema\"",
+      "id": "schema"
+    },
+    {
+      "level": 4,
+      "text": "API \"schema\"",
+      "id": "api-schema"
+    },
+    {
+      "level": 4,
+      "text": "Data \"schema\"",
+      "id": "data-schema"
+    },
+    {
+      "level": 4,
+      "text": "OpenAPI and JSON Schema",
+      "id": "openapi-and-json-schema"
+    },
+    {
+      "level": 4,
+      "text": "Check the openapi.json",
+      "id": "check-the-openapi-json"
+    },
+    {
+      "level": 4,
+      "text": "What is OpenAPI for",
+      "id": "what-is-openapi-for"
+    },
+    {
+      "level": 3,
+      "text": "Configure the app entrypoint in pyproject.toml",
+      "id": "configure-the-app-entrypoint-in-pyproject-toml"
+    },
+    {
+      "level": 3,
+      "text": "fastapi dev with path or with --entrypoint CLI option",
+      "id": "fastapi-dev-with-path-or-with-entrypoint-cli-option"
+    },
+    {
+      "level": 3,
+      "text": "Deploy your app (optional)",
+      "id": "deploy-your-app-optional"
+    },
+    {
+      "level": 2,
+      "text": "Recap, step by step",
+      "id": "recap-step-by-step"
+    },
+    {
+      "level": 3,
+      "text": "Step 1: import FastAPI",
+      "id": "step-1-import-fastapi"
+    },
+    {
+      "level": 3,
+      "text": "Step 2: create a FastAPI \"instance\"",
+      "id": "step-2-create-a-fastapi-instance"
+    },
+    {
+      "level": 3,
+      "text": "Step 3: create a path operation",
+      "id": "step-3-create-a-path-operation"
+    },
+    {
+      "level": 4,
+      "text": "Path",
+      "id": "path"
+    },
+    {
+      "level": 4,
+      "text": "Operation",
+      "id": "operation"
+    },
+    {
+      "level": 4,
+      "text": "Define a path operation decorator",
+      "id": "define-a-path-operation-decorator"
+    },
+    {
+      "level": 3,
+      "text": "Step 4: define the path operation function",
+      "id": "step-4-define-the-path-operation-function"
+    },
+    {
+      "level": 3,
+      "text": "Step 5: return the content",
+      "id": "step-5-return-the-content"
+    },
+    {
+      "level": 3,
+      "text": "Step 6: Deploy it",
+      "id": "step-6-deploy-it"
+    },
+    {
+      "level": 4,
+      "text": "About FastAPI Cloud",
+      "id": "about-fastapi-cloud"
+    },
+    {
+      "level": 4,
+      "text": "Deploy to other cloud providers",
+      "id": "deploy-to-other-cloud-providers"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

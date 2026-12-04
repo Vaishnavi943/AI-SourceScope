@@ -1,0 +1,119 @@
+{
+  "doc_id": "response-model",
+  "title": "Response Model",
+  "url": "https://fastapi.tiangolo.com/tutorial/response-model/",
+  "n_chars": 21440,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Response Model - Return Type",
+      "id": "response-model-return-type"
+    },
+    {
+      "level": 2,
+      "text": "response_model Parameter",
+      "id": "response-model-parameter"
+    },
+    {
+      "level": 3,
+      "text": "response_model Priority",
+      "id": "response-model-priority"
+    },
+    {
+      "level": 2,
+      "text": "Return the same input data",
+      "id": "return-the-same-input-data"
+    },
+    {
+      "level": 2,
+      "text": "Add an output model",
+      "id": "add-an-output-model"
+    },
+    {
+      "level": 3,
+      "text": "response_model or Return Type",
+      "id": "response-model-or-return-type"
+    },
+    {
+      "level": 2,
+      "text": "Return Type and Data Filtering",
+      "id": "return-type-and-data-filtering"
+    },
+    {
+      "level": 3,
+      "text": "Type Annotations and Tooling",
+      "id": "type-annotations-and-tooling"
+    },
+    {
+      "level": 3,
+      "text": "FastAPI Data Filtering",
+      "id": "fastapi-data-filtering"
+    },
+    {
+      "level": 2,
+      "text": "See it in the docs",
+      "id": "see-it-in-the-docs"
+    },
+    {
+      "level": 2,
+      "text": "Other Return Type Annotations",
+      "id": "other-return-type-annotations"
+    },
+    {
+      "level": 3,
+      "text": "Return a Response Directly",
+      "id": "return-a-response-directly"
+    },
+    {
+      "level": 3,
+      "text": "Annotate a Response Subclass",
+      "id": "annotate-a-response-subclass"
+    },
+    {
+      "level": 3,
+      "text": "Invalid Return Type Annotations",
+      "id": "invalid-return-type-annotations"
+    },
+    {
+      "level": 3,
+      "text": "Disable Response Model",
+      "id": "disable-response-model"
+    },
+    {
+      "level": 2,
+      "text": "Response Model encoding parameters",
+      "id": "response-model-encoding-parameters"
+    },
+    {
+      "level": 3,
+      "text": "Use the response_model_exclude_unset parameter",
+      "id": "use-the-response-model-exclude-unset-parameter"
+    },
+    {
+      "level": 4,
+      "text": "Data with values for fields with defaults",
+      "id": "data-with-values-for-fields-with-defaults"
+    },
+    {
+      "level": 4,
+      "text": "Data with the same values as the defaults",
+      "id": "data-with-the-same-values-as-the-defaults"
+    },
+    {
+      "level": 3,
+      "text": "response_model_include and response_model_exclude",
+      "id": "response-model-include-and-response-model-exclude"
+    },
+    {
+      "level": 4,
+      "text": "Using list s instead of set s",
+      "id": "using-lists-instead-of-sets"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

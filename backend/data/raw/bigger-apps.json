@@ -1,0 +1,119 @@
+{
+  "doc_id": "bigger-apps",
+  "title": "Bigger Applications",
+  "url": "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+  "n_chars": 25911,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Bigger Applications - Multiple Files",
+      "id": "bigger-applications-multiple-files"
+    },
+    {
+      "level": 2,
+      "text": "An example file structure",
+      "id": "an-example-file-structure"
+    },
+    {
+      "level": 2,
+      "text": "APIRouter",
+      "id": "apirouter"
+    },
+    {
+      "level": 3,
+      "text": "Import APIRouter",
+      "id": "import-apirouter"
+    },
+    {
+      "level": 3,
+      "text": "Path operations with APIRouter",
+      "id": "path-operations-with-apirouter"
+    },
+    {
+      "level": 2,
+      "text": "Dependencies",
+      "id": "dependencies"
+    },
+    {
+      "level": 2,
+      "text": "Another module with APIRouter",
+      "id": "another-module-with-apirouter"
+    },
+    {
+      "level": 3,
+      "text": "Import the dependencies",
+      "id": "import-the-dependencies"
+    },
+    {
+      "level": 4,
+      "text": "How relative imports work",
+      "id": "how-relative-imports-work"
+    },
+    {
+      "level": 3,
+      "text": "Add some custom tags , responses , and dependencies",
+      "id": "add-some-custom-tags-responses-and-dependencies"
+    },
+    {
+      "level": 2,
+      "text": "The main FastAPI",
+      "id": "the-main-fastapi"
+    },
+    {
+      "level": 3,
+      "text": "Import FastAPI",
+      "id": "import-fastapi"
+    },
+    {
+      "level": 3,
+      "text": "Import the APIRouter",
+      "id": "import-the-apirouter"
+    },
+    {
+      "level": 3,
+      "text": "How the importing works",
+      "id": "how-the-importing-works"
+    },
+    {
+      "level": 3,
+      "text": "Avoid name collisions",
+      "id": "avoid-name-collisions"
+    },
+    {
+      "level": 3,
+      "text": "Include the APIRouter s for users and items",
+      "id": "include-the-apirouters-for-users-and-items"
+    },
+    {
+      "level": 3,
+      "text": "Include an APIRouter with a custom prefix , tags , responses , and dependencies",
+      "id": "include-an-apirouter-with-a-custom-prefix-tags-responses-and-dependencies"
+    },
+    {
+      "level": 3,
+      "text": "Include a path operation",
+      "id": "include-a-path-operation"
+    },
+    {
+      "level": 2,
+      "text": "Configure the entrypoint in pyproject.toml",
+      "id": "configure-the-entrypoint-in-pyproject-toml"
+    },
+    {
+      "level": 2,
+      "text": "Check the automatic API docs",
+      "id": "check-the-automatic-api-docs"
+    },
+    {
+      "level": 2,
+      "text": "Include the same router multiple times with different prefix",
+      "id": "include-the-same-router-multiple-times-with-different-prefix"
+    },
+    {
+      "level": 2,
+      "text": "Include an APIRouter in another",
+      "id": "include-an-apirouter-in-another"
+    }
+  ],
+  "status": "fetched"
+}

@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]          # so `import app` and `import eval` work when running plain `pytest`
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+# Only error classes that break at runtime (syntax errors, undefined names, bad comparisons, invalid f-strings).
+# Style rules are left off on purpose so lint failures always mean a real bug.
+select = ["E9", "F63", "F7", "F82"]

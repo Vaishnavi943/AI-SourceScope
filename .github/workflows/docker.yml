@@ -1,0 +1,23 @@
+name: Docker image
+# Manual: building bakes the vector index into the image (downloads the embedding model), so it takes a few minutes.
+on:
+  workflow_dispatch:
+    inputs:
+      preload_reranker:
+        description: "Also bake in the cross-encoder reranker (~1 GB)"
+        default: "false"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: backend
+          push: false
+          tags: sourcescope-api:ci
+          build-args: PRELOAD_RERANKER=${{ inputs.preload_reranker }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max

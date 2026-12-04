@@ -1,0 +1,15 @@
+.venv
+.env
+__pycache__
+*.pyc
+.pytest_cache
+tests
+data/chroma
+data/chunks
+data/*.db
+data/*.sqlite*
+eval/results/*_answers_*
+eval/results/*_conv_*
+eval/results/*_retrieval_*
+eval/results/*.csv
+eval/labels

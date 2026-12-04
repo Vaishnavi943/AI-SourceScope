@@ -1,0 +1,64 @@
+{
+  "doc_id": "request-files",
+  "title": "Request Files",
+  "url": "https://fastapi.tiangolo.com/tutorial/request-files/",
+  "n_chars": 14164,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Request Files",
+      "id": "request-files"
+    },
+    {
+      "level": 2,
+      "text": "Import File",
+      "id": "import-file"
+    },
+    {
+      "level": 2,
+      "text": "Define File Parameters",
+      "id": "define-file-parameters"
+    },
+    {
+      "level": 2,
+      "text": "File Parameters with UploadFile",
+      "id": "file-parameters-with-uploadfile"
+    },
+    {
+      "level": 3,
+      "text": "UploadFile",
+      "id": "uploadfile"
+    },
+    {
+      "level": 2,
+      "text": "What is \"Form Data\"",
+      "id": "what-is-form-data"
+    },
+    {
+      "level": 2,
+      "text": "Optional File Upload",
+      "id": "optional-file-upload"
+    },
+    {
+      "level": 2,
+      "text": "UploadFile with Additional Metadata",
+      "id": "uploadfile-with-additional-metadata"
+    },
+    {
+      "level": 2,
+      "text": "Multiple File Uploads",
+      "id": "multiple-file-uploads"
+    },
+    {
+      "level": 3,
+      "text": "Multiple File Uploads with Additional Metadata",
+      "id": "multiple-file-uploads-with-additional-metadata"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

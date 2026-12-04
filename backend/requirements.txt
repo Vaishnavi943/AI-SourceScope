@@ -1,0 +1,5 @@
+# Development: runtime + tests.   For the Docker image see requirements-prod.txt
+-r requirements-prod.txt
+pytest>=8.0
+httpx>=0.27
+ruff>=0.5

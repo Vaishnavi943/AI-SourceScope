@@ -1,0 +1,64 @@
+{
+  "doc_id": "websockets",
+  "title": "WebSockets",
+  "url": "https://fastapi.tiangolo.com/advanced/websockets/",
+  "n_chars": 17357,
+  "headings": [
+    {
+      "level": 1,
+      "text": "WebSockets",
+      "id": "websockets"
+    },
+    {
+      "level": 2,
+      "text": "Install websockets",
+      "id": "install-websockets"
+    },
+    {
+      "level": 2,
+      "text": "WebSockets client",
+      "id": "websockets-client"
+    },
+    {
+      "level": 3,
+      "text": "In production",
+      "id": "in-production"
+    },
+    {
+      "level": 2,
+      "text": "Create a websocket",
+      "id": "create-a-websocket"
+    },
+    {
+      "level": 2,
+      "text": "Await for messages and send messages",
+      "id": "await-for-messages-and-send-messages"
+    },
+    {
+      "level": 2,
+      "text": "Try it",
+      "id": "try-it"
+    },
+    {
+      "level": 2,
+      "text": "Using Depends and others",
+      "id": "using-depends-and-others"
+    },
+    {
+      "level": 3,
+      "text": "Try the WebSockets with dependencies",
+      "id": "try-the-websockets-with-dependencies"
+    },
+    {
+      "level": 2,
+      "text": "Handling disconnections and multiple clients",
+      "id": "handling-disconnections-and-multiple-clients"
+    },
+    {
+      "level": 2,
+      "text": "More info",
+      "id": "more-info"
+    }
+  ],
+  "status": "fetched"
+}

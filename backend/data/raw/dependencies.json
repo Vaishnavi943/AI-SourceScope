@@ -1,0 +1,79 @@
+{
+  "doc_id": "dependencies",
+  "title": "Dependencies",
+  "url": "https://fastapi.tiangolo.com/tutorial/dependencies/",
+  "n_chars": 12502,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Dependencies",
+      "id": "dependencies"
+    },
+    {
+      "level": 2,
+      "text": "What is \"Dependency Injection\"",
+      "id": "what-is-dependency-injection"
+    },
+    {
+      "level": 2,
+      "text": "First Steps",
+      "id": "first-steps"
+    },
+    {
+      "level": 3,
+      "text": "Create a dependency, or \"dependable\"",
+      "id": "create-a-dependency-or-dependable"
+    },
+    {
+      "level": 3,
+      "text": "Import Depends",
+      "id": "import-depends"
+    },
+    {
+      "level": 3,
+      "text": "Declare the dependency, in the \"dependant\"",
+      "id": "declare-the-dependency-in-the-dependant"
+    },
+    {
+      "level": 2,
+      "text": "Share Annotated dependencies",
+      "id": "share-annotated-dependencies"
+    },
+    {
+      "level": 2,
+      "text": "To async or not to async",
+      "id": "to-async-or-not-to-async"
+    },
+    {
+      "level": 2,
+      "text": "Integrated with OpenAPI",
+      "id": "integrated-with-openapi"
+    },
+    {
+      "level": 2,
+      "text": "Simple usage",
+      "id": "simple-usage"
+    },
+    {
+      "level": 2,
+      "text": "FastAPI plug-ins",
+      "id": "fastapi-plug-ins"
+    },
+    {
+      "level": 2,
+      "text": "FastAPI compatibility",
+      "id": "fastapi-compatibility"
+    },
+    {
+      "level": 2,
+      "text": "Simple and Powerful",
+      "id": "simple-and-powerful"
+    },
+    {
+      "level": 2,
+      "text": "Integrated with OpenAPI",
+      "id": "integrated-with-openapi_1"
+    }
+  ],
+  "status": "fetched"
+}

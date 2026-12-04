@@ -1,0 +1,109 @@
+{
+  "doc_id": "path-params",
+  "title": "Path Parameters",
+  "url": "https://fastapi.tiangolo.com/tutorial/path-params/",
+  "n_chars": 11088,
+  "headings": [
+    {
+      "level": 1,
+      "text": "Path Parameters",
+      "id": "path-parameters"
+    },
+    {
+      "level": 2,
+      "text": "Path parameters with types",
+      "id": "path-parameters-with-types"
+    },
+    {
+      "level": 2,
+      "text": "Data conversion",
+      "id": "data-conversion"
+    },
+    {
+      "level": 2,
+      "text": "Data validation",
+      "id": "data-validation"
+    },
+    {
+      "level": 2,
+      "text": "Documentation",
+      "id": "documentation"
+    },
+    {
+      "level": 2,
+      "text": "Standards-based benefits, alternative documentation",
+      "id": "standards-based-benefits-alternative-documentation"
+    },
+    {
+      "level": 2,
+      "text": "Pydantic",
+      "id": "pydantic"
+    },
+    {
+      "level": 2,
+      "text": "Order matters",
+      "id": "order-matters"
+    },
+    {
+      "level": 2,
+      "text": "Predefined values",
+      "id": "predefined-values"
+    },
+    {
+      "level": 3,
+      "text": "Create an Enum class",
+      "id": "create-an-enum-class"
+    },
+    {
+      "level": 3,
+      "text": "Declare a path parameter",
+      "id": "declare-a-path-parameter"
+    },
+    {
+      "level": 3,
+      "text": "Check the docs",
+      "id": "check-the-docs"
+    },
+    {
+      "level": 3,
+      "text": "Working with Python enumerations",
+      "id": "working-with-python-enumerations"
+    },
+    {
+      "level": 4,
+      "text": "Compare enumeration members",
+      "id": "compare-enumeration-members"
+    },
+    {
+      "level": 4,
+      "text": "Get the enumeration value",
+      "id": "get-the-enumeration-value"
+    },
+    {
+      "level": 4,
+      "text": "Return enumeration members",
+      "id": "return-enumeration-members"
+    },
+    {
+      "level": 2,
+      "text": "Path parameters containing paths",
+      "id": "path-parameters-containing-paths"
+    },
+    {
+      "level": 3,
+      "text": "OpenAPI support",
+      "id": "openapi-support"
+    },
+    {
+      "level": 3,
+      "text": "Path convertor",
+      "id": "path-convertor"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

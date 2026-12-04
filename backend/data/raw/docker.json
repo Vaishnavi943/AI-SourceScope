@@ -1,0 +1,194 @@
+{
+  "doc_id": "docker",
+  "title": "FastAPI in Containers - Docker",
+  "url": "https://fastapi.tiangolo.com/deployment/docker/",
+  "n_chars": 27220,
+  "headings": [
+    {
+      "level": 1,
+      "text": "FastAPI in Containers - Docker",
+      "id": "fastapi-in-containers-docker"
+    },
+    {
+      "level": 2,
+      "text": "What is a Container",
+      "id": "what-is-a-container"
+    },
+    {
+      "level": 2,
+      "text": "What is a Container Image",
+      "id": "what-is-a-container-image"
+    },
+    {
+      "level": 2,
+      "text": "Container Images",
+      "id": "container-images"
+    },
+    {
+      "level": 2,
+      "text": "Containers and Processes",
+      "id": "containers-and-processes"
+    },
+    {
+      "level": 2,
+      "text": "Build a Docker Image for FastAPI",
+      "id": "build-a-docker-image-for-fastapi"
+    },
+    {
+      "level": 3,
+      "text": "Package Requirements",
+      "id": "package-requirements"
+    },
+    {
+      "level": 3,
+      "text": "Create the FastAPI Code",
+      "id": "create-the-fastapi-code"
+    },
+    {
+      "level": 3,
+      "text": "Dockerfile",
+      "id": "dockerfile"
+    },
+    {
+      "level": 4,
+      "text": "Use CMD - Exec Form",
+      "id": "use-cmd-exec-form"
+    },
+    {
+      "level": 4,
+      "text": "Directory Structure",
+      "id": "directory-structure"
+    },
+    {
+      "level": 4,
+      "text": "Behind a TLS Termination Proxy",
+      "id": "behind-a-tls-termination-proxy"
+    },
+    {
+      "level": 4,
+      "text": "Docker Cache",
+      "id": "docker-cache"
+    },
+    {
+      "level": 3,
+      "text": "Build the Docker Image",
+      "id": "build-the-docker-image"
+    },
+    {
+      "level": 3,
+      "text": "Start the Docker Container",
+      "id": "start-the-docker-container"
+    },
+    {
+      "level": 2,
+      "text": "Check it",
+      "id": "check-it"
+    },
+    {
+      "level": 2,
+      "text": "Interactive API docs",
+      "id": "interactive-api-docs"
+    },
+    {
+      "level": 2,
+      "text": "Alternative API docs",
+      "id": "alternative-api-docs"
+    },
+    {
+      "level": 2,
+      "text": "Build a Docker Image with a Single-File FastAPI",
+      "id": "build-a-docker-image-with-a-single-file-fastapi"
+    },
+    {
+      "level": 2,
+      "text": "Deployment Concepts",
+      "id": "deployment-concepts"
+    },
+    {
+      "level": 2,
+      "text": "HTTPS",
+      "id": "https"
+    },
+    {
+      "level": 2,
+      "text": "Running on Startup and Restarts",
+      "id": "running-on-startup-and-restarts"
+    },
+    {
+      "level": 2,
+      "text": "Replication - Number of Processes",
+      "id": "replication-number-of-processes"
+    },
+    {
+      "level": 3,
+      "text": "Load Balancer",
+      "id": "load-balancer"
+    },
+    {
+      "level": 3,
+      "text": "One Load Balancer - Multiple Worker Containers",
+      "id": "one-load-balancer-multiple-worker-containers"
+    },
+    {
+      "level": 3,
+      "text": "One Process per Container",
+      "id": "one-process-per-container"
+    },
+    {
+      "level": 3,
+      "text": "Containers with Multiple Processes and Special Cases",
+      "id": "containers-with-multiple-processes-and-special-cases"
+    },
+    {
+      "level": 4,
+      "text": "A Simple App",
+      "id": "a-simple-app"
+    },
+    {
+      "level": 4,
+      "text": "Docker Compose",
+      "id": "docker-compose"
+    },
+    {
+      "level": 2,
+      "text": "Memory",
+      "id": "memory"
+    },
+    {
+      "level": 2,
+      "text": "Previous Steps Before Starting and Containers",
+      "id": "previous-steps-before-starting-and-containers"
+    },
+    {
+      "level": 3,
+      "text": "Multiple Containers",
+      "id": "multiple-containers"
+    },
+    {
+      "level": 3,
+      "text": "Single Container",
+      "id": "single-container"
+    },
+    {
+      "level": 3,
+      "text": "Base Docker Image",
+      "id": "base-docker-image"
+    },
+    {
+      "level": 2,
+      "text": "Deploy the Container Image",
+      "id": "deploy-the-container-image"
+    },
+    {
+      "level": 2,
+      "text": "Docker Image with uv",
+      "id": "docker-image-with-uv"
+    },
+    {
+      "level": 2,
+      "text": "Recap",
+      "id": "recap"
+    }
+  ],
+  "status": "fetched"
+}

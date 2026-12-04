@@ -1,0 +1,21 @@
+# Runtime dependencies only (what the Docker image installs). PyTorch is installed separately as the CPU build.
+requests>=2.31
+beautifulsoup4>=4.12
+markdownify>=0.13
+pyyaml>=6.0
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+langchain-text-splitters>=0.3
+chromadb>=0.5
+sentence-transformers>=3.0
+openai>=1.30
+anthropic>=0.40
+sqlmodel>=0.0.16
+rank-bm25>=0.2.2
+numpy>=1.26
+langgraph>=0.4
+langgraph-checkpoint-sqlite>=2.0
+aiosqlite>=0.20

@@ -1,0 +1,37 @@
+# Render Blueprint: New > Blueprint > pick this repo. Secrets marked `sync: false` are asked for in the dashboard.
+services:
+  - type: web
+    name: sourcescope-api
+    runtime: docker
+    dockerContext: ./backend
+    dockerfilePath: ./backend/Dockerfile
+    plan: standard            # 2 GB RAM. The local embedding model + Chroma + the agent need more than the 512 MB tiers.
+    healthCheckPath: /health
+    autoDeploy: true
+    disk:
+      name: sourcescope-state     # chat threads, query logs and feedback survive redeploys
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: LLM_PROVIDER
+        value: claude
+      - key: LLM_MODEL
+        value: claude-sonnet-5-5
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: EMBEDDING_PROVIDER
+        value: local
+      - key: ABSTAIN_THRESHOLD
+        value: "0.35"             # replace with the value your retrieval evaluation suggested
+      - key: SQLITE_URL
+        value: sqlite:////var/data/sourcescope.db
+      - key: CHECKPOINTER
+        value: sqlite
+      - key: CHECKPOINT_DB
+        value: /var/data/checkpoints.sqlite
+      - key: CORS_ORIGINS
+        sync: false               # your frontend URL(s), comma-separated, e.g. https://sourcescope.vercel.app
+      - key: RATE_LIMIT_PER_HOUR
+        value: "60"               # per client IP; an agentic question costs 4
+      - key: DAILY_REQUEST_CAP
+        value: "400"              # hard stop across everyone: protects your API bill
