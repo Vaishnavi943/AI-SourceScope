@@ -35,7 +35,7 @@ export interface SearchResponse {
   retrieval: RetrievalMode;
   rerank: boolean;
   results: SearchResult[];
-  timings: { embed_ms: number; search_ms: number };
+  timings: { embed_ms: number; search_ms: number; total_ms?: number };
 }
 
 export interface DocumentInfo {
